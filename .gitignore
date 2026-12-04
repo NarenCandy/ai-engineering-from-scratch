@@ -159,3 +159,24 @@ site/landscape-logos-*.bin
 site/playground/dist/
 site/playground-map.json
 site/playground-licenses.txt
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# AI model checkpoints
+*.pt
+*.pth
+*.safetensors
+
+# Environment secrets
+.env
+.env.*
+
+# IDE
+.vscode/
+.idea/
